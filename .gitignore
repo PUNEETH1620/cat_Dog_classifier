@@ -1,0 +1,13 @@
+# Datasets
+training_set/
+test_set/
+dataset/
+
+# Models (Large files)
+*.h5
+*.keras
+
+# Startups/Logs
+__pycache__/
+*.csv
+.ipynb_checkpoints/
